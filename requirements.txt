@@ -1,0 +1,13 @@
+pandas
+numpy
+beautifulsoup4
+nltk
+xgboost
+matplotlib
+seaborn
+fastapi
+uvicorn
+joblib
+urllib3
+scikit-learn
+sentence-transformers
